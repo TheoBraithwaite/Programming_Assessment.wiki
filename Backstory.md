@@ -1,0 +1,1 @@
+You're harsh, cross and brave. But there's more to you than your tormented past.
