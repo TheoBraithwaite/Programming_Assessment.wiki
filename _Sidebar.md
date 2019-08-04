@@ -1,2 +1,0 @@
-Test
-`_Sidebar.<extension>`
